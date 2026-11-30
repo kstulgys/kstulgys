@@ -28,9 +28,13 @@ Open-source tools and the consultancy site.
 
 🚢 [**open-ship**](https://github.com/kstulgys/open-ship) - self-hosted agents that review, fix and approve pull requests on your team's GitHub repos. It runs on your own host and uses your own model keys · [code](https://github.com/kstulgys/open-ship)
 
-📄 [**twpdf**](https://www.tailwindpdf.com) - Tailwind HTML to PDF. My CV is rendered with it · [code](https://github.com/kstulgys/twpdf)
+📄 [**twpdf**](https://www.tailwindpdf.com) - Tailwind HTML to PDF. My CV is rendered with it [private]
 
 🏋️ [**fabb**](https://fabbin.app) - auto-books my gym classes: two-week timetable, standing rules, day-before cron. A [companion skill](https://github.com/kstulgys/fabb-skill) runs it from a coding agent · [code](https://github.com/kstulgys/fabb)
+
+⏱️ [**ubw-timesheet**](https://github.com/kstulgys/ubw-timesheet) - fill and submit Unit4 ERP (UBW) timesheets from any coding agent or a terminal · [code](https://github.com/kstulgys/ubw-timesheet)
+
+🎫 [**agent-ticket-workflow**](https://github.com/kstulgys/agent-ticket-workflow) - an agent skill that works an Azure Boards, Jira or GitHub ticket end to end · [code](https://github.com/kstulgys/agent-ticket-workflow)
 
 📐 [**kastproductions.com**](https://kastproductions.com) - the consultancy site: Next.js static export, shadcn/ui on Tailwind v4 · [code](https://github.com/kastproductions/kastproductions)
 
