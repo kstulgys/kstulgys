@@ -32,8 +32,6 @@ Open-source tools and the consultancy site.
 
 🏋️ [**fabb**](https://fabbin.app) - auto-books my gym classes: two-week timetable, standing rules, day-before cron. A [companion skill](https://github.com/kstulgys/fabb-skill) runs it from a coding agent · [code](https://github.com/kstulgys/fabb)
 
-⏱️ [**ubw-timesheet**](https://github.com/kstulgys/ubw-timesheet) - fill and submit Unit4 ERP (UBW) timesheets from any coding agent or a terminal · [code](https://github.com/kstulgys/ubw-timesheet)
-
 🎫 [**agent-ticket-workflow**](https://github.com/kstulgys/agent-ticket-workflow) - an agent skill that works an Azure Boards, Jira or GitHub ticket end to end · [code](https://github.com/kstulgys/agent-ticket-workflow)
 
 📐 [**kastproductions.com**](https://kastproductions.com) - the consultancy site: Next.js static export, shadcn/ui on Tailwind v4 · [code](https://github.com/kastproductions/kastproductions)
